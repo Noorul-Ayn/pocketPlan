@@ -1,10 +1,7 @@
 import 'package:flutter/material.dart';
-<<<<<<< HEAD
 import 'package:pocket_plan/features/home/presentation/pages/home_page.dart';
-=======
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:pocket_plan/core/presentation/main_navigation.dart';
->>>>>>> upstream/main
 import 'injection_container.dart' as di;
 import 'core/theme/appTheme.dart';
 
@@ -22,7 +19,6 @@ class PocketPlanApp extends StatelessWidget {
     return MaterialApp(
       title: 'Pocket Plan',
       debugShowCheckedModeBanner: false,
-<<<<<<< HEAD
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
         useMaterial3: true,
@@ -31,11 +27,3 @@ class PocketPlanApp extends StatelessWidget {
     );
   }
 }
-=======
-      theme: AppTheme.lightTheme,
-      home: const MainNavigation(),
-    );
-  }
-}
-
->>>>>>> upstream/main
